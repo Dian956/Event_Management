@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Create Event</title>
+</head>
+<body>
+
+<h1>Create Event</h1>
+
+<form method="POST" action="create_event.php">
+
+    <label for="eventName">Event Name:</label><br>
+    <input type="text" id="eventName" name="eventName" required><br><br>
+
+    <label for="eventType">Event Type:</label><br>
+    <input type="text" id="eventType" name="eventType"><br><br>
+
+    <label for="date">Date:</label><br>
+    <input type="date" id="date" name="date" required><br><br>
+
+    <label for="time">Time:</label><br>
+    <input type="time" id="time" name="time"><br><br>
+
+    <label for="location">Location:</label><br>
+    <input type="text" id="location" name="location"><br><br>
+
+    <label for="client">Client Name:</label><br>
+    <input type="text" id="client" name="client"><br><br>
+
+    <label for="budget">Budget:</label><br>
+    <input type="number" id="budget" name="budget"><br><br>
+
+    <label for="description">Description:</label><br>
+    <textarea id="description" name="description"></textarea><br><br>
+
+    <button type="submit">Create Event</button>
+
+</form>
+
+</body>
+</html>
